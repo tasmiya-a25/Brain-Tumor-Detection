@@ -42,8 +42,7 @@ brain-tumor-detection/
 ├── README.md
 └── requirements.txt
 ⚙️ Setup Instructions
-🔹 1. Clone the repository
-git clone https://github.com/furqanabdulrahman-65/brain-tumor-detection.git
+
 cd brain-tumor-detection
 🔹 2. Create virtual environment
 python -m venv venv
@@ -86,8 +85,7 @@ Add user authentication
 Improve model accuracy
 Real-time diagnosis
 👨‍💻 Author
-
-Furqan Abdul Rahman
+Tasmiya.a
 
 AI Developer | Web Developer
 ⭐ Contribute
